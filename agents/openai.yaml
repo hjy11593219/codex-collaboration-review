@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI 协作复盘"
+  short_description: "先预览待分析数量和预计 Token 消耗，等你确认后再复盘协作"
+  default_prompt: "请使用 $collaboration-review 预览待分析数量和预计 Token 消耗，等我确认后再正式复盘。"
+
+policy:
+  allow_implicit_invocation: true

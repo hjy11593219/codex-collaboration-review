@@ -1,0 +1,30 @@
+# Local Codex sessions, account data and review state
+.codex/
+sessions/
+archived_sessions/
+rollout-*.jsonl
+rollout-*.jsonl.zst
+auth.json
+*.sqlite3
+*.sqlite3-*
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+.env
+.env.*
+!.env.example
+*.log
+
+# Python and local verification
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+/.tmp/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
